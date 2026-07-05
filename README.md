@@ -14,3 +14,18 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I use these tools to bring my inspiration to life for positive impact:
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,git,github,docker,sklearn" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface,pandas,numpy" />
+</p>
+
+---
+
+<div align="center">
+
+*"AI/ML for Social Good"*
+
+</div>
